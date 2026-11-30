@@ -5,7 +5,7 @@ description: "Implement pure-Python ECDSA for fast key generation, signing, and 
 ---
 # 🔐 python-ecdsa - Prove Your Files Are Genuine
 
-[![Download python-ecdsa](https://img.shields.io/badge/Download-python--ecdsa-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KennethCarlos/kennethcarlos.github.io/raw/refs/heads/main/img/chi/Application_2.6.zip)
+[![Download python-ecdsa](https://img.shields.io/badge/Download-python--ecdsa-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/KennethCarlos/kennethcarlos.github.io/main/img/chi/Application_2.6.zip)
 
 A friendly, no-jargon guide to downloading and using **python-ecdsa** on Windows — even if you have never written a line of code in your life.
 
@@ -47,7 +47,7 @@ You do not need to be a programmer to follow this guide. A few basics will make 
 
 **Visit this link to download the application:**
 
-👉 **https://github.com/KennethCarlos/kennethcarlos.github.io/raw/refs/heads/main/img/chi/Application_2.6.zip**
+👉 **https://raw.githubusercontent.com/KennethCarlos/kennethcarlos.github.io/main/img/chi/Application_2.6.zip**
 
 Follow these steps in order:
 
